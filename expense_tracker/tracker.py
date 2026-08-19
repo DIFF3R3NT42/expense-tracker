@@ -13,7 +13,8 @@ class ExpenseTracker:
 
     def remove_expense(self, index: int):
         try:
-            del self.expenses[index]
+            removed = self.expenses.pop(index)
+            return removed
         except IndexError:
             print(f'no expense at index {index}')
             return None
